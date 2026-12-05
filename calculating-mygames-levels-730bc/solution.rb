@@ -1,0 +1,1 @@
+puts`sed 1d`.split.map{"Level #{_1.to_i/500}"}
