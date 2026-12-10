@@ -1,0 +1,1 @@
+puts %w[thumb index middle ring little ring middle index][gets.to_i%8-1]
